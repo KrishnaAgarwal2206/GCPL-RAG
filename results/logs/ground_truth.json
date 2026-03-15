@@ -1,0 +1,194 @@
+{
+  "Q1": {
+    "query": "What percentage reduction in forecast error can FMCG companies achieve using AI-based demand forecasting?",
+    "type": "factual",
+    "relevant_chunk_ids": [
+      "table_ai_supply_chain_efficiency_prophet_2025_9",
+      "table_ai_demand_forecasting_fmcg_unilever_2026_6",
+      "section_ai_demand_forecasting_fmcg_unilever_2026_final",
+      "133",
+      "109",
+      "86",
+      "96",
+      "15",
+      "48",
+      "59",
+      "116"
+    ],
+    "notes": "Papers on AI demand forecasting with FMCG focus are relevant — prophet, unilever case study"
+  },
+  "Q2": {
+    "query": "Which FMCG companies have implemented generative AI in their supply chain operations?",
+    "type": "factual",
+    "relevant_chunk_ids": [
+      "section_genai_supply_chain_visibility_fmcg_2025_final",
+      "section_mit_genai_supply_chain_ops_2024_3_1400",
+      "section_genai_flexible_resilient_supply_chain_2025_7_1393",
+      "1713",
+      "1681",
+      "1676",
+      "1442",
+      "326",
+      "1430",
+      "443"
+    ],
+    "notes": "FMCG visibility paper and MIT ops paper cover company implementations"
+  },
+  "Q3": {
+    "query": "What is the average ROI reported for AI implementations in FMCG procurement?",
+    "type": "factual",
+    "relevant_chunk_ids": [
+      "table_ai_demand_forecasting_supply_chain_2024_9",
+      "table_ai_demand_forecasting_fmcg_unilever_2026_14",
+      "section_mit_genai_supply_chain_ops_2024_15_1412",
+      "35",
+      "108",
+      "134",
+      "30",
+      "1433",
+      "34",
+      "13",
+      "1760",
+      "32"
+    ],
+    "notes": "ROI data expected in MIT paper and Unilever case study tables"
+  },
+  "Q4": {
+    "query": "What are the differences between AI applications in demand forecasting versus inventory management in FMCG?",
+    "type": "comparative",
+    "relevant_chunk_ids": [
+      "section_ai_inventory_management_review_2025_10_73",
+      "section_ai_enhanced_inventory_demand_forecasting_2024_5_47",
+      "section_ai_inventory_management_review_2025_4_67",
+      "table_ai_supply_chain_efficiency_prophet_2025_9",
+      "165",
+      "13",
+      "156",
+      "306",
+      "43",
+      "119",
+      "14"
+    ],
+    "notes": "Inventory review paper and enhanced forecasting paper directly compare both domains"
+  },
+  "Q5": {
+    "query": "How do the risks of implementing AI in FMCG supply chains differ from the benefits?",
+    "type": "comparative",
+    "relevant_chunk_ids": [
+      "section_ai_demand_forecasting_supply_chain_2024_15_38",
+      "section_genai_flexible_resilient_supply_chain_2025_7_1393",
+      "section_genai_flexible_resilient_supply_chain_2025_6_1392",
+      "section_mit_genai_supply_chain_ops_2024_15_1412",
+      "246",
+      "110",
+      "1681",
+      "30",
+      "1430",
+      "73",
+      "1756",
+      "1754",
+      "312"
+    ],
+    "notes": "Resilience paper and forecasting paper cover risks vs benefits"
+  },
+  "Q6": {
+    "query": "Compare the maturity levels of GenAI adoption in logistics versus procurement in consumer goods companies.",
+    "type": "comparative",
+    "relevant_chunk_ids": [
+      "table_arxiv_genai_supply_chain_2024_1",
+      "section_arxiv_rethinking_supply_chain_planning_genai_2025_31_130",
+      "section_arxiv_rethinking_supply_chain_planning_genai_2025_0_110",
+      "table_genai_supply_chain_visibility_fmcg_2025_7",
+      "453",
+      "1678",
+      "1687",
+      "117",
+      "1448",
+      "1471",
+      "393"
+    ],
+    "notes": "arXiv rethinking paper and visibility paper cover maturity levels"
+  },
+  "Q7": {
+    "query": "If AI improves demand forecasting accuracy in FMCG, what is the downstream impact on supplier relationships and procurement costs?",
+    "type": "multi_hop",
+    "relevant_chunk_ids": [
+      "section_ai_demand_forecasting_supply_chain_2024_9_36",
+      "section_ai_demand_forecasting_fmcg_unilever_2026_final",
+      "section_mit_genai_supply_chain_ops_2024_15_1412",
+      "86",
+      "230",
+      "225",
+      "314",
+      "109",
+      "54",
+      "112",
+      "132",
+      "116"
+    ],
+    "notes": "Multi-hop — needs forecasting + procurement connection. Unilever paper most likely"
+  },
+  "Q8": {
+    "query": "How does GenAI in warehouse management affect last-mile delivery performance in FMCG supply chains?",
+    "type": "multi_hop",
+    "relevant_chunk_ids": [
+      "table_genai_supply_chain_visibility_fmcg_2025_7",
+      "table_genai_supply_chain_visibility_fmcg_2025_5",
+      "section_genai_flexible_resilient_supply_chain_2025_6_1392",
+      "section_arxiv_rethinking_supply_chain_planning_genai_2025_0_110",
+      "1687",
+      "55",
+      "1684",
+      "1448",
+      "1430",
+      "1445",
+      "1691",
+      "393",
+      "1695"
+    ],
+    "notes": "Visibility FMCG paper most relevant — covers warehouse and last-mile"
+  },
+  "Q9": {
+    "query": "What are the risks?",
+    "type": "ambiguous",
+    "relevant_chunk_ids": [
+      "section_ai_demand_forecasting_supply_chain_2024_15_38",
+      "section_genai_flexible_resilient_supply_chain_2025_7_1393",
+      "section_mit_genai_supply_chain_ops_2024_15_1412",
+      "418",
+      "421",
+      "420",
+      "246",
+      "110",
+      "586",
+      "1108",
+      "587",
+      "591",
+      "615"
+    ],
+    "notes": "Ambiguous — after rewriting to AI risks in FMCG, risk sections in multiple papers relevant"
+  },
+  "Q10": {
+    "query": "How is GCPL using technology?",
+    "type": "ambiguous",
+    "relevant_chunk_ids": [
+      "section_gcpl_annual_report_2024_281_439",
+      "table_gcpl_annual_report_2024_21",
+      "section_gcpl_annual_report_2024_77_183",
+      "section_gcpl_annual_report_2024_84_210",
+      "section_gcpl_annual_report_2024_86_235",
+      "section_gcpl_annual_report_2024_328_573",
+      "387",
+      "408",
+      "392",
+      "773",
+      "833",
+      "536",
+      "481",
+      "570",
+      "1017",
+      "1056"
+    ],
+    "notes": "GCPL annual report chunks are all relevant — company-specific query"
+  }
+}

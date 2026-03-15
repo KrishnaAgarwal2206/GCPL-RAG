@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-openai
+langchain-experimental
+openai
+sentence-transformers
+faiss-cpu
+rank-bm25
+pymupdf
+unstructured[pdf]
+python-dotenv
+pandas
+numpy
+tiktoken
+tqdm
+pydantic
